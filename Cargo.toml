@@ -1,0 +1,15 @@
+[package]
+name = "vec-db"
+version = "0.1.0"
+edition = "2021"
+description = "Disk-backed HNSW vector database with SQ8 quantization, BM25 hybrid search (RRF), metadata filtering, and CRC32 WAL persistence."
+license = "MIT"
+
+[[bin]]
+name = "vecdb"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1

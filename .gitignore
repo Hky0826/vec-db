@@ -1,0 +1,4 @@
+/target
+**/*.rs.bk
+vecdb_data/
+.DS_Store
